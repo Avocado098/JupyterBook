@@ -1,11 +1,7 @@
-# Welcome to your Jupyter Book
+# 📖 A Little Preface
 
-This is a small sample book to give you a feel for how book content is
-structured.
-It shows off a few of the major file types, as well as some sample content.
-It does not go in-depth into any particular topic - check out [the Jupyter Book documentation](https://jupyterbook.org) for more information.
+This Jupyter Book is more than just a collection of notes — it’s a curated trail of thoughts, experiments, and discoveries from my deep learning journey. Inside, you’ll find assignments, laboratory tasks, and explorations that shaped my understanding of the subject.
 
-Check out the content pages bundled with this sample book to see more.
+Think of it as a mix between a lab notebook and a storybook: structured enough to be useful, but personal enough to keep things interesting. Some parts may feel like guided tutorials, others like late-night realizations written down before they escaped me.
 
-```{tableofcontents}
-```
+I hope you not only learn something new but also catch a glimpse of how exciting (and sometimes frustrating) deep learning can be. After all, every code cell tells a story, and every bug fixed is a small victory worth remembering.

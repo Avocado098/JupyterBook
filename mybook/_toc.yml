@@ -1,9 +1,26 @@
-# Table of contents
-# Learn more at https://jupyterbook.org/customize/toc.html
-
 format: jb-book
 root: intro
+
 chapters:
-- file: markdown
-- file: notebooks
-- file: markdown-notebooks
+  - file: about
+
+  - file: Portfolio/Portfolio
+    title: Portfolio
+    sections:
+      - file: Portfolio/LabTask/LabTask
+        title: Lab Tasks
+        sections:
+          - file: Portfolio/LabTask/Laboratory_Task_2
+          - file: Portfolio/LabTask/Laboratory_Task_3
+          - file: Portfolio/LabTask/Laboratory_Task_4
+          - file: Portfolio/LabTask/Laboratory_Task_5
+
+      - file: Portfolio/Project/Project
+        title: Projects
+        sections:
+          - file: Portfolio/Project/Autoencoder
+
+      - file: Portfolio/Assignment/Assignment
+        title: Assignments
+        sections:
+          - file: Portfolio/Assignment/Reaction Paper
