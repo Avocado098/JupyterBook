@@ -3,7 +3,7 @@
 # Book settings 
 title: "My Portfolio" 
 author: "Rachel Jasmine Canaman" 
-logo: https://capsule-render.vercel.app/api?type=egg&height=300&color=FFDB58&text=It's%20me%20Jas&fontAlignY=42&animation=scaleIn
+logo: C:\Users\User\JupyterBook\api.svg
 
 # Execution settings
 execute:

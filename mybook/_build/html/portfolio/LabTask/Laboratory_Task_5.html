@@ -61,7 +61,7 @@
     <link rel="author" title="About these documents" href="../../about.html" />
     <link rel="index" title="Index" href="../../genindex.html" />
     <link rel="search" title="Search" href="../../search.html" />
-    <link rel="next" title="Project" href="../Project/Project.html" />
+    <link rel="next" title="Laboratory Task 6" href="Laboratory_Task_6.html" />
     <link rel="prev" title="Laboratory Task 4" href="Laboratory_Task_4.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
@@ -154,8 +154,8 @@
       
     
     
-    <img src="https://capsule-render.vercel.app/api?type=egg&height=300&color=FFDB58&text=It's%20me%20Jas&fontAlignY=42&animation=scaleIn" class="logo__image only-light" alt="My Portfolio - Home"/>
-    <script>document.write(`<img src="https://capsule-render.vercel.app/api?type=egg&height=300&color=FFDB58&text=It's%20me%20Jas&fontAlignY=42&animation=scaleIn" class="logo__image only-dark" alt="My Portfolio - Home"/>`);</script>
+    <img src="../../_static/api.svg" class="logo__image only-light" alt="My Portfolio - Home"/>
+    <script>document.write(`<img src="../../_static/api.svg" class="logo__image only-dark" alt="My Portfolio - Home"/>`);</script>
   
   
 </a></div>
@@ -190,6 +190,7 @@
 <li class="toctree-l3"><a class="reference internal" href="Laboratory_Task_3.html">Laboratory Task 3</a></li>
 <li class="toctree-l3"><a class="reference internal" href="Laboratory_Task_4.html">Laboratory Task 4</a></li>
 <li class="toctree-l3 current active"><a class="current reference internal" href="#">Laboratory Task 5</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Laboratory_Task_6.html">Laboratory Task 6</a></li>
 </ul>
 </details></li>
 <li class="toctree-l2 has-children"><a class="reference internal" href="../Project/Project.html">Projects</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
@@ -409,6 +410,7 @@ Section: <strong>DS4A</strong></p>
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">torch</span>
 <span class="kn">import</span> <span class="nn">numpy</span> <span class="k">as</span> <span class="nn">np</span>
 <span class="kn">import</span> <span class="nn">sys</span>
+<span class="kn">import</span> <span class="nn">random</span>
 </pre></div>
 </div>
 </div>
@@ -519,11 +521,6 @@ There are several ways to do this.</p>
 </pre></div>
 </div>
 </div>
-<div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>
-</pre></div>
-</div>
-</div>
 </div>
 <p><strong>9. Create a tensor y with the same number of elements as x, that can be matrix-multiplied with x</strong> <br>
 Use PyTorch directly (not NumPy) to create a tensor of random integers between 0 (inclusive) and 5 (exclusive). Use 42 as seed.
@@ -538,8 +535,8 @@ Think about what shape it should have to permit matrix multiplication.</p>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>tensor([[0, 1, 0],
-        [3, 2, 1]])
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>tensor([[1, 3, 3],
+        [0, 3, 1]])
 </pre></div>
 </div>
 </div>
@@ -553,9 +550,9 @@ Think about what shape it should have to permit matrix multiplication.</p>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>tensor([[12, 11,  4],
-        [12, 10,  4],
-        [ 3,  6,  1]])
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>tensor([[ 3, 21, 13],
+        [ 2, 18, 10],
+        [ 4, 15, 13]])
 </pre></div>
 </div>
 </div>
@@ -602,11 +599,11 @@ Think about what shape it should have to permit matrix multiplication.</p>
       </div>
     </a>
     <a class="right-next"
-       href="../Project/Project.html"
+       href="Laboratory_Task_6.html"
        title="next page">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">Project</p>
+        <p class="prev-next-title">Laboratory Task 6</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>
